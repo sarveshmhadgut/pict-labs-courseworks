@@ -1,0 +1,40 @@
+[project]
+name = "NLP"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10, <3.13"
+dependencies = [
+    "accelerate",
+    "datasets",
+    "evaluate",
+    "gensim",
+    "ipykernel",
+    "ipywidgets",
+    "jupyterlab",
+    "nltk",
+    "notebook",
+    "numpy",
+    "pandas",
+    "rich",
+    "sacrebleu",
+    "sacremoses",
+    "scikit-learn",
+    "sentencepiece",
+    "spacy",
+    "termcolor",
+    "torch",
+    "torchaudio",
+    "torchvision",
+    "transformers",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
+
+[tool.uv]
+environments = ["sys_platform == 'darwin'"]
+
+[tool.ruff]
+ignore = ["I001", "SIM117", "BLE001", "UP006", "UP035", "F401", "F841", "PLR0402", "PYI059",  "UP028", "UP045"]

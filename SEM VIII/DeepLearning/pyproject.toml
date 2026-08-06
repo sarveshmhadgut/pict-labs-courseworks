@@ -1,0 +1,33 @@
+[project]
+name = "DeepLearning"
+version = "0.1.0"
+description = "Deep learning experiments"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+
+dependencies = [
+    "catppuccin",
+    "matplotlib",
+    "pandas",
+    "rich",
+    "scikit-learn",
+    "seaborn",
+    "pydot",
+    "graphviz",
+    "yfinance",
+    "jinja2",
+    "tensorflow-macos",
+    "tensorflow-metal",
+    "numpy<2",
+]
+
+[tool.ruff]
+ignore = [
+    "I001",
+    "SIM117",
+    "BLE001",
+    "UP006",
+    "UP035",
+    "F401",
+    "F841",
+]

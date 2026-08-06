@@ -1,0 +1,161 @@
+/* Global Base Styles */
+body, [class*="css"] {
+    font-family: "Satoshi", sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Satoshi", sans-serif !important;
+    color: #fff !important;
+}
+
+html, [data-testid="stAppViewContainer"] {
+    font-family: "Satoshi", sans-serif !important;
+    background: url("./back.png") no-repeat center center fixed !important;
+    background-size: cover !important;
+    min-height: 100vh !important;
+}
+
+/* Typography & Headers */
+h1, .main-title {
+    font-family: "SpaceMono Nerd Font Mono", "Satoshi", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+    color: #92FDD3 !important;
+    font-weight: bold !important;
+    margin-top: 30px !important;
+    text-shadow: #000000 0px 0px 13px !important;
+    text-align: center !important;
+    background: none !important;
+    -webkit-text-fill-color: #59D6FF !important;
+    font-size: 4.5rem;
+    letter-spacing: normal;
+}
+
+/* Primary Action Buttons */
+button, div[data-testid="stButton"] > button {
+    font-family: "Satoshi", sans-serif !important;
+    background-color: #000 !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease-in-out !important;
+}
+
+button:hover, div[data-testid="stButton"] > button:hover {
+    background-color: #0a0a0a !important;
+    color: #92FDD3 !important;
+}
+
+button:active, div[data-testid="stButton"] > button:active {
+    background-color: #92FDD3 !important;
+    color: #59D6FF !important;
+    transform: scale(0.98) !important;
+}
+
+div.element-container:has(div.stButton),
+div.element-container:has(div[data-testid="stButton"]),
+div.stButton, div[data-testid="stButton"] {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin-top: 0px !important;
+}
+
+div[data-testid="stButton"] > button {
+    width: auto !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+}
+
+/* Camera & Video Feed */
+[data-testid="stCameraInput"] video, [data-testid="stCameraInput"] img {
+    object-fit: cover;
+    width: 100%;
+    border-radius: 20px;
+}
+
+[data-testid="stCameraInput"] {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #000;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    background: #0a0a0a;
+    padding: 5px;
+}
+
+/* Toggle Switches */
+div.element-container:has(label[data-baseweb="checkbox"]),
+div.element-container:has(div.stToggle),
+div.element-container:has(div.stCheckbox) {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin-bottom: -15px !important;
+}
+
+label[data-baseweb="checkbox"] {
+    display: flex !important;
+    align-items: center !important;
+    margin: 0 auto !important;
+}
+
+label[data-baseweb="checkbox"] div {
+    color: #fff !important;
+    font-family: "Satoshi", sans-serif !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+}
+
+/* Navigation Tabs */
+div[data-testid="stTabs"] [data-baseweb="tab-list"],
+div[data-testid="stTabs"] [data-baseweb="tab-list"] > div {
+    background-color: transparent !important;
+    justify-content: center !important;
+    display: flex !important;
+    width: 100%;
+    gap: 0px !important;
+}
+
+button[data-baseweb="tab"] {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0px !important;
+    margin: 0 10px !important;
+    padding: 8px 5px !important;
+    border-bottom: 2px solid transparent !important;
+}
+
+button[data-baseweb="tab"] p {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #fff !important;
+    font-family: "Satoshi", sans-serif !important;
+    transition: color 0.3s ease;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] p {
+    color: #92FDD3 !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    border-bottom: 2px solid #92FDD3 !important;
+}
+
+div[data-baseweb="tab-highlight"] {
+    display: none !important;
+}
+
+/* Structural Utilities */
+#MainMenu {visibility: hidden;}
+header {visibility: hidden;}
+footer {visibility: hidden;}
+
+.block-container {
+    padding-top: 2rem !important;
+    max-width: 800px !important;
+}

@@ -1,0 +1,28 @@
+[project]
+name = "deeplearningminiproject"
+version = "0.1.0"
+description = "Face recognition attendance system with anti-spoofing"
+readme = "README.md"
+requires-python = ">=3.9,<3.11"
+
+dependencies = [
+    "opencv-python>=4.6,<5.0",
+    "Pillow>=9.0,<11.0",
+    "face_recognition==1.3.0",
+    "streamlit>=1.30",
+    "face-recognition-models",
+    "setuptools<70",
+]
+
+
+[dependency-groups]
+dev = [
+    "build>=1.4.3",
+]
+
+
+[tool.ruff]
+ignore = ["I001", "SIM117", "BLE001", "UP006", "UP035", "F401", "F841", "EXE002", "DTZ005"]
+
+[tool.uv.sources]
+face-recognition-models = { git = "https://github.com/ageitgey/face_recognition_models" }
